@@ -5534,7 +5534,7 @@ PrefabInstance:
     - target: {fileID: 323204401274196619, guid: 3173c9516c9929940a6c9ab9a8a46b01,
         type: 3}
       propertyPath: TabNumber
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 323204401274196619, guid: 3173c9516c9929940a6c9ab9a8a46b01,
         type: 3}

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6173350821c514d4b90c0b2d3c807680, type: 3}
+  m_Name: Cliente1 P2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueChoiceData
+  situationText: "A m\xE1quina de cart\xE3o \u201Cparece estar com problema\u201D,
+    posso ajudar?"
+  choices:
+  - choiceText: "Conferir a m\xE1quina normalmente"
+    riscoPorConsequencia: 0
+    exposicaoPorConsequencia: 0
+    mensagemEducativa: 
+    hasEvent: 1
+    eventId: Cliente 1 P1
+    nextDialogueNode: {fileID: 0}
+  - choiceText: Aceitar ajuda do cliente
+    riscoPorConsequencia: 2
+    exposicaoPorConsequencia: 0
+    mensagemEducativa: ' '
+    hasEvent: 1
+    eventId: Cliente 1 P2
+    nextDialogueNode: {fileID: 0}
+  - choiceText: Digitar dados manualmente
+    riscoPorConsequencia: 5
+    exposicaoPorConsequencia: 10
+    mensagemEducativa: ' '
+    hasEvent: 1
+    eventId: Cliente 1 P3
+    nextDialogueNode: {fileID: 0}
+  - choiceText: "Permitir que o cliente manipule a m\xE1quina longe do balc\xE3o"
+    riscoPorConsequencia: 3
+    exposicaoPorConsequencia: 5
+    mensagemEducativa: ' '
+    hasEvent: 1
+    eventId: Cliente 1 P4
+    nextDialogueNode: {fileID: 0}
