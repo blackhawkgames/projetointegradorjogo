@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6173350821c514d4b90c0b2d3c807680, type: 3}
+  m_Name: Cliente2 P2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueChoiceData
+  situationText: "T\xE1 aqui, olha o comprovante."
+  choices:
+  - choiceText: Conferir o pagamento no sistema
+    riscoPorConsequencia: 0
+    exposicaoPorConsequencia: 0
+    mensagemEducativa: 
+    hasEvent: 1
+    eventId: Cliente 2 P1
+    nextDialogueNode: {fileID: 0}
+  - choiceText: "Pedir confirma\xE7\xE3o ao respons\xE1vel pelo caixa"
+    riscoPorConsequencia: 0
+    exposicaoPorConsequencia: 0
+    mensagemEducativa: ' '
+    hasEvent: 1
+    eventId: Cliente 2 P2
+    nextDialogueNode: {fileID: 0}
+  - choiceText: Aceitar apenas a imagem do comprovante
+    riscoPorConsequencia: 2
+    exposicaoPorConsequencia: 0
+    mensagemEducativa: ' '
+    hasEvent: 1
+    eventId: Cliente 2 P3
+    nextDialogueNode: {fileID: 0}
+  - choiceText: "Entregar o pedido sem confirma\xE7\xE3o"
+    riscoPorConsequencia: 3
+    exposicaoPorConsequencia: 3
+    mensagemEducativa: ' '
+    hasEvent: 1
+    eventId: Cliente 2 P4
+    nextDialogueNode: {fileID: 0}
