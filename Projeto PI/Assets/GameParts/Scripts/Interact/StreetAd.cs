@@ -9,6 +9,7 @@ public class StreetAd : MonoBehaviour
 
     [Header("Conteúdo do Anúncio")]
     public Sprite AdImage;
+    [TextArea(5, 5)]
     public string AdText;
     public float AdID;
 
@@ -19,7 +20,9 @@ public class StreetAd : MonoBehaviour
     public float Risco = 1f;
 
     [Header("Interações")]
+    public UnityEvent WinConsequences;
     public UnityEvent Consequences;
+    public UnityEvent VisualConsequence;
 
     private bool HasInteracted;
 
@@ -44,10 +47,29 @@ public class StreetAd : MonoBehaviour
 
     public void ConsequenciaConcluida()
     {
-        if (IsOnlyVisual) return;
-
         HasInteracted = true;
         CanPlayerInteract = false;
+        
+        if (IsOnlyVisual)
+        {
+            VisualConsequence?.Invoke();
+            return;
+        }
+
         Consequences?.Invoke();
+    }
+
+    public void ConsequenciaIgnorada()
+    {
+        HasInteracted = true;
+        CanPlayerInteract = false;
+
+        if (IsOnlyVisual)
+        {
+            VisualConsequence?.Invoke();
+            return;
+        }
+
+        WinConsequences?.Invoke();
     }
 }
